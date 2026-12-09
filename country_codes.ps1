@@ -1,4 +1,4 @@
-# Mapping of country/region names to two-letter ISO country/region codes
+﻿# Mapping of country/region names to two-letter ISO country/region codes
 # Created for use with the Convert-BuildingMappingToEcdnSubnetMapping.ps1 script.
 # Since CQD Building Mapping exports the country/region name, but eCDN Subnet Mapping expects the two-letter ISO country/region code.
 #
